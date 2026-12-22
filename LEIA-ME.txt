@@ -1,0 +1,13 @@
+J&A FINANÇAS - VERSÃO 2 (NOMES ATUALIZADOS)
+
+Usuários de demonstração: Jhones Rodrigues, Aline Rodrigues e Família J&A.
+
+Inclui painel financeiro, lançamento de receitas e despesas, cartões Nubank/Bradesco, controle manual do terreno Caixa, relatórios e temas claro/escuro/automático.
+
+ATENÇÃO: protótipo sem login, Face ID, conexão bancária ou sincronização entre iPhones. Os espaços pessoais são filtros, NÃO permissões de privacidade. Os dados são locais e os exemplos são fictícios. Não registre informações financeiras reais ou sensíveis nesta versão.
+
+Para testar no Windows: extraia o ZIP; abra a pasta em um servidor local, como 'python -m http.server 8000', e acesse http://localhost:8000.
+Para instalar no iPhone como PWA: publique o conteúdo em hospedagem HTTPS; no Safari, use Compartilhar > Adicionar à Tela de Início. Repetir no segundo iPhone não sincroniza dados nesta versão.
+Próxima fase: autenticação e regras de acesso com Firebase Authentication/Firestore, sincronização e testes seguros.
+
+VERSÃO 3: index.html inclui o CSS e o JavaScript, evitando perda de aparência caso o arquivo seja aberto isoladamente. Para instalar no iPhone, publique todos os arquivos extraídos. GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root) > Save.

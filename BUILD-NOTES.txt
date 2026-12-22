@@ -1,0 +1,1 @@
+Versão 3: estilo e JavaScript incorporados no index.html para evitar a tela sem formatação quando apenas o HTML for aberto. Para instalar como PWA, publicar também manifest.webmanifest, sw.js e os ícones. Publicar os arquivos EXTRAÍDOS, não o ZIP. Não usar dados reais nesta demonstração.
