@@ -8,6 +8,6 @@ export const firebaseConfig = {
   appId: '1:209302234850:web:f8776c83aecec1ae2060bb'
 };
 export const UIDS = {
-  jhones: 'a1kIA5GVizbuVxBgJpoBgZQ12M93',
-  aline: 'wGZLfHNwoQZzZqUr5K4VcuUsDiA2'
+  jhones: 'wGZLfHNwoQZzZqUr5K4VcuUsDiA2',
+  aline: 'a1kIA5GVizbuVxBgJpoBgZQ12M93'
 };
